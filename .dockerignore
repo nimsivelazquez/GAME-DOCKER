@@ -1,0 +1,4 @@
+.nimsi
+__pycache__
+*.pyc
+.git
