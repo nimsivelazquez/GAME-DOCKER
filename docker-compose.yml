@@ -2,3 +2,9 @@ services:
   game:
     build: .
     container_name: GAME-MIKE
+    command: python game.py
+    tty: true
+    stdin_open: true
+    environment:
+      - SDL_VIDEODRIVER=dummy
+      - SDL_AUDIODRIVER=dummy
